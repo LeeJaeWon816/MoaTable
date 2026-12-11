@@ -1,0 +1,28 @@
+kakao-key.txt
+reservations.db
+node_modules/
+google-places-key.txt
+
+# Node.js
+node_modules/
+
+# Database
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# API Keys
+kakao-key.txt
+google-places-key.txt
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

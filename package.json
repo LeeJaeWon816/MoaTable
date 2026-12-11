@@ -1,0 +1,16 @@
+{
+  "name": "national-restaurant-reservation-demo",
+  "version": "2.2.0",
+  "description": "전국 행정구역 기반 음식점 검색 및 시연 예약 시스템",
+  "private": true,
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check hours.js && node --check booking.js && node --check public/app.js && node test-hours.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "sqlite3": "^6.0.1"
+  }
+}

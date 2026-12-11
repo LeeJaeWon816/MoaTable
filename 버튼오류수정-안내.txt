@@ -1,0 +1,10 @@
+모아테이블 관리자 영업시간 자동조회 버튼 수정
+
+버그: 관리자 페이지의 `영업시간 자동 조회` 버튼에 클릭 이벤트가 연결되어 있지 않아 무반응.
+해결: public/app.js에 API 요청과 조회 상태 표시 연결, admin.html에 캐시 방지 버전 추가.
+
+적용: 서버 종료 -> 이 ZIP의 Restaurant-app/public 폴더 내용을 기존 Restaurant-app/public 폴더에 덮어쓰기 -> 서버 재시작 -> 관리자 페이지 Ctrl+Shift+R.
+
+기존 reservations.db, kakao-key.txt, google-places-key.txt, node_modules 삭제 금지.
+전국 영업시간이 모두 제공되는 것은 아닙니다. 카카오 장소 검색 API는 영업시간을 제공하지 않고, 확인되지 않은 매장은 관리자 수동 설정이 필요합니다.
+Google Maps 조회 정보는 이용 조건에 따라 데이터베이스에 자동 영구 저장하지 않습니다.
